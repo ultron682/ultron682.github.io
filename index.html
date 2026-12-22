@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hexandev Studio</title>
+<meta name="description" content="Hexandev Studio, the makers of Magnum Heroes: RTS Strategy for Android.">
+<meta name="theme-color" content="#0b0a10">
+<meta property="og:title" content="Hexandev Studio">
+<meta property="og:url" content="https://hexandev-studio.eu/">
+<meta property="og:image" content="https://hexandev-studio.eu/magnum-heroes/og.jpg">
+<link rel="icon" type="image/webp" href="/magnum-heroes/art/brand/icon.webp">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(20px,5vw,56px);color:#efe9db;font:18px/1.55 Georgia,serif;background:linear-gradient(90deg,#0b0a10e6,#0b0a1066),linear-gradient(0deg,#0b0a10,#0b0a1000 45%),#0b0a10 url(/magnum-heroes/art/scene/undead_night.webp) center/cover}
+h1{margin:0;font-size:20px;font-weight:400}
+main{max-width:520px;padding:48px 0}
+img{display:block;width:min(440px,100%);height:auto}
+p{margin:20px 0 28px}
+a{color:#e7bd5b}
+.go{display:inline-block;padding:12px 24px;background:#e7bd5b;color:#0b0a10;text-decoration:none;border-radius:4px}
+.go:hover{background:#fbe7a8}
+a:focus-visible{outline:2px solid #fbe7a8;outline-offset:3px}
+footer{font-size:16px}
+</style>
+</head>
+<body>
+<h1>Hexandev Studio</h1>
+<main>
+<img src="/magnum-heroes/art/brand/wordmark.webp" width="1285" height="420" alt="Magnum Heroes">
+<p id="t">A real-time fantasy strategy game for Android. Elves against the undead: build your base, gather resources and lead your army into battle.</p>
+<a class="go" id="g" href="/magnum-heroes/">See the game</a>
+</main>
+<footer><a id="p" href="/magnum-heroes/privacy/">Privacy policy</a></footer>
+<script>
+if((navigator.language||'').startsWith('pl')){
+document.documentElement.lang='pl';
+t.textContent='Fantastyczna strategia czasu rzeczywistego na Androida. Elfy przeciw nieumarłym: zbuduj bazę, zbieraj surowce i poprowadź armię do bitwy.';
+g.textContent='Zobacz grę';p.textContent='Polityka prywatności'}
+</script>
+</body>
+</html>
